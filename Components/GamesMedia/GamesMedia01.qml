@@ -90,6 +90,11 @@ Item {
             asynchronous: true
             fillMode: Image.PreserveAspectFit
             visible: si.current === imgA
+
+            // Anti-aliasing / smoother scaling
+            smooth: true
+            mipmap: true
+            antialiasing: true
         }
         Image {
             id: imgB
@@ -97,6 +102,11 @@ Item {
             asynchronous: true
             fillMode: Image.PreserveAspectFit
             visible: si.current === imgB
+
+            // Anti-aliasing / smoother scaling
+            smooth: true
+            mipmap: true
+            antialiasing: true
         }
 
         Connections {
